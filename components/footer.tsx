@@ -89,9 +89,9 @@ export default function Footer() {
           <div>
             <h3 className="text-lg font-semibold mb-4">Contact Us</h3>
             <address className="not-italic text-sm text-muted-foreground">
-              <p>Shanghai, India</p>
               <p>DLF gate 3</p>
               <p>Hyderabas</p>
+              <p> India</p>
               <p className="mt-2">Tel: 400-123-4567</p>
               <p>Email: test.meesalapavan2003@gmail.com</p>
             </address>

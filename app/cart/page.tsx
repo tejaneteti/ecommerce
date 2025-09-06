@@ -49,7 +49,7 @@ export default function CartPage() {
 
   return (
     <div className="container px-4 py-8 md:px-6 md:py-12">
-      <h1 className="text-3xl font-bold mb-8">购物车</h1>
+      <h1 className="text-3xl font-bold mb-8">Shopping cart</h1>
 
       <div className="grid gap-8 lg:grid-cols-3">
         {/* 购物车商品列表 */}

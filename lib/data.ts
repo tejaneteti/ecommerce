@@ -64,7 +64,7 @@ export const products: Product[] = [
   {
     id: "4",
     name: "Moisturizing cream set",
-    description: "滋润保湿面霜套装，适合各种肤质，让肌肤水润光滑。",
+    description: "Moisturizing and moisturizing cream set, suitable for all skin types, making the skin hydrated and smooth.",
     price: 259,
     image: "/placeholder.svg?height=400&width=400&text=面霜",
     category: "beauty",
